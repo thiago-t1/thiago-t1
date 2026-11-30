@@ -1,129 +1,119 @@
+<!-- GT3 Tech — Thiago | thiago-t1 GitHub Profile -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:1E3A8A&height=210&section=header&text=Thiago%20%7C%20Full%20Stack%20Developer&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Cybersecurity&descAlignY=60&descSize=18" />
+<!-- HERO BANNER via capsule-render -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=0,2,30&text=Thiago&fontAlign=50&fontAlignY=40&fontSize=52&fontColor=ffffff&desc=Founder%20%26%20Full%20Stack%20Developer&descAlign=50&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
 
+<!-- Typing SVG -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&multiline=false&width=500&lines=whoami;cat+skills.json;nmap+-sV+gt3tech.app;git+push+origin+main;node+server.js+--secure" alt="typing" />
+
+<!-- Badges -->
+<a href="https://gt3tech.app">
+  <img src="https://img.shields.io/badge/%F0%9F%8F%A2%20GT3%20Tech-Founder-00ff41?style=for-the-badge&labelColor=0d1117" />
+</a>
+&nbsp;
+<a href="https://thiago.win">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/%F0%9F%9B%A1%20Cybersecurity-OWASP%20%7C%20Kali-bc8cff?style=for-the-badge&labelColor=0d1117" />
+
+<br><br>
+
+</div>
+
+---
+
+## `{ whoami }`
+
+```bash
+→ name       = "Thiago"
+→ role       = "Founder & Full Stack Developer"
+→ company    = "GT3 Tech"           # https://gt3tech.app
+→ portfolio  = "thiago.win"         # https://thiago.win
+→ focus      = ["Secure Apps", "SaaS", "DevSecOps"]
+→ security   = ["OWASP", "Kali Linux", "Pentest"]
+→ status     = "🟢 building in public"
+```
+
+---
+
+## `{ tech.stack }`
+
+**Languages & Frameworks**
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black)](https://reactjs.org)
+[![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+**Database & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white)
+
+**Security**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=flat-square&logo=kali-linux&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000?style=flat-square&logo=owasp&logoColor=white)
+![Pentest](https://img.shields.io/badge/Pentest-00ff41?style=flat-square&logo=hackthebox&logoColor=black)
+![RBAC](https://img.shields.io/badge/RBAC-bc8cff?style=flat-square&logo=auth0&logoColor=white)
+
+---
+
+## `{ github.stats }`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiago-t1&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=58a6ff&text_color=e6edf3&ring_color=00ff41" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-t1&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=e6edf3" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-t1&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff41&fire=ffa657&currStreakLabel=00ff41" />
+
+</div>
+
+---
+
+## `{ contributions }`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thiago-t1/thiago-t1/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thiago-t1/thiago-t1/output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/thiago-t1/thiago-t1/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+## `{ connect }`
+
+<div align="center">
+
+<a href="https://gt3tech.app">
+  <img src="https://img.shields.io/badge/%F0%9F%8F%A2%20GT3%20Tech-gt3tech.app-00ff41?style=for-the-badge&labelColor=0d1117" />
+</a>
+&nbsp;
+<a href="https://thiago.win">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
+</a>
+&nbsp;
 <a href="https://github.com/thiago-t1">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;Software+Engineering+%7C+Cybersecurity;TypeScript+%7C+Next.js+%7C+Node.js;Secure+by+Design;Building+scalable+software" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F%20GitHub-thiago--t1-e6edf3?style=for-the-badge&logo=github&labelColor=0d1117" />
 </a>
 
-<br />
+<br><br>
 
-![GitHub followers](https://img.shields.io/github/followers/thiago-t1?style=for-the-badge&color=1E40AF&labelColor=020617)
-![GitHub stars](https://img.shields.io/github/stars/thiago-t1?affiliations=OWNER&style=for-the-badge&color=1E40AF&labelColor=020617)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=0,2,30&section=footer" width="100%" />
 
-</div>
-
-## 👨‍💻 Sobre mim
-
-Desenvolvedor **Full Stack** focado em criar software moderno, seguro e escalável — do frontend ao backend, banco de dados, testes e deploy.
-
-Transformo ideias em produtos funcionais com atenção à **experiência do usuário, qualidade do código, performance e segurança**.
-
-<div align="center">
-
-`Software Engineering` · `Full Stack Development` · `Cybersecurity`
-
-</div>
-
-- ⚡ **Stack principal:** TypeScript, React, Next.js e Node.js
-- 🛡️ **Segurança:** aplicações seguras, Linux, Kali Linux e OWASP
-- 🧪 **Qualidade:** testes unitários, integração e E2E
-- 🚀 **Objetivo:** construir soluções úteis, robustas e bem projetadas
-
-## 🧰 Tech Stack
-
-### Linguagens
-
-<div align="center">
-
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-![SQL](https://skillicons.dev/icons?i=mysql)
-![Bash](https://skillicons.dev/icons?i=bash)
-
-</div>
-
-### Frontend & Backend
-
-<div align="center">
-
-![React](https://skillicons.dev/icons?i=react)
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![Vite](https://skillicons.dev/icons?i=vite)
-![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
-![NPM](https://skillicons.dev/icons?i=npm)
-
-</div>
-
-### Cloud, Dados, Testes & Ferramentas
-
-<div align="center">
-
-![Cloudflare](https://skillicons.dev/icons?i=cloudflare)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![SQLite](https://skillicons.dev/icons?i=sqlite)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Linux](https://skillicons.dev/icons?i=linux)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-![Vitest](https://skillicons.dev/icons?i=vitest)
-
-</div>
-
-`Cloudflare Workers` · `D1` · `Drizzle ORM` · `Playwright` · `REST APIs` · `RBAC` · `CI/CD` · `Responsive Design`
-
-## 🛡️ Cybersecurity
-
-<div align="center">
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Application Security](https://img.shields.io/badge/Application_Security-1E40AF?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Secure by Design](https://img.shields.io/badge/Secure_by_Design-0F172A?style=for-the-badge&logo=shield&logoColor=white)
-
-</div>
-
-Interesses e práticas: **OWASP Top 10, autenticação e autorização, RBAC, proteção contra brute force, rate limiting, security headers, validação de entrada, análise de vulnerabilidades, hardening e estudos de malware em ambientes controlados para fins educacionais e defensivos.**
-
-> 🔐 Segurança não é uma etapa final: faz parte de todo o ciclo de desenvolvimento.
-
-## 🐍 Contribuições em movimento
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/thiago-t1/thiago-t1/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
-> Atualizada automaticamente todos os dias por GitHub Actions.
-
-## 🚀 Projetos & interesses
-
-- **SaaS e plataformas web:** experiências completas, multi-tenant e responsivas
-- **APIs e backend:** regras de negócio, autenticação, autorização e persistência
-- **Cloud & serverless:** aplicações distribuídas e eficientes na edge
-- **Cybersecurity:** laboratórios educacionais, defesa de aplicações e DevSecOps
-- **Qualidade:** automação de testes, documentação e arquitetura sustentável
-
-## 🤝 Vamos conectar
-
-<div align="center">
-
-<a href="https://github.com/thiago-t1">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/thiagocampos-ti/">
-  <img src="https://img.shields.io/badge/LinkedIn-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-### 💬 Aberto a conexões, colaboração e novos desafios.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:1E3A8A&height=120&section=footer" />
+> *"Security is not a final step — it is part of every step of the development cycle."*
 
 </div>
