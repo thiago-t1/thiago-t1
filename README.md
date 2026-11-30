@@ -2,22 +2,21 @@
 
 <div align="center">
 
-<!-- HERO BANNER via capsule-render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=0,2,30&text=Thiago&fontAlign=50&fontAlignY=40&fontSize=52&fontColor=ffffff&desc=Founder%20%26%20Full%20Stack%20Developer&descAlign=50&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a1a0d,100:001a0a&height=200&section=header&text=Thiago&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" />
 
-<!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&multiline=false&width=500&lines=whoami;cat+skills.json;nmap+-sV+gt3tech.app;git+push+origin+main;node+server.js+--secure" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&width=500&lines=whoami;cat+skills.json;nmap+-sV+gt3tech.app;git+push+origin+main;node+server.js+--secure" alt="typing" />
 
-<!-- Badges -->
+<br>
+
 <a href="https://gt3tech.app">
-  <img src="https://img.shields.io/badge/%F0%9F%8F%A2%20GT3%20Tech-Founder-00ff41?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/🏢_GT3_Tech-Founder-00ff41?style=for-the-badge&labelColor=0d1117" />
 </a>
 &nbsp;
 <a href="https://thiago.win">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/🌐_Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%9B%A1%20Cybersecurity-OWASP%20%7C%20Kali-bc8cff?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/🛡_Cybersecurity-OWASP_|_Kali-bc8cff?style=for-the-badge&labelColor=0d1117" />
 
 <br><br>
 
@@ -71,10 +70,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiago-t1&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=58a6ff&text_color=e6edf3&ring_color=00ff41" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-t1&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=e6edf3" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiago-t1&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=58a6ff&text_color=e6edf3&ring_color=00ff41" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-t1&layout=compact&langs_count=8&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=e6edf3" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-t1&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff41&fire=ffa657&currStreakLabel=00ff41" />
+<img src="https://streak-stats.demolab.com/?user=thiago-t1&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff41&fire=ffa657&currStreakLabel=00ff41&sideLabels=e6edf3&dates=7d8590" />
 
 </div>
 
@@ -99,20 +98,20 @@
 <div align="center">
 
 <a href="https://gt3tech.app">
-  <img src="https://img.shields.io/badge/%F0%9F%8F%A2%20GT3%20Tech-gt3tech.app-00ff41?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/🏢_GT3_Tech-gt3tech.app-00ff41?style=for-the-badge&labelColor=0d1117" />
 </a>
 &nbsp;
 <a href="https://thiago.win">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/🌐_Portfolio-thiago.win-58a6ff?style=for-the-badge&labelColor=0d1117" />
 </a>
 &nbsp;
 <a href="https://github.com/thiago-t1">
-  <img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F%20GitHub-thiago--t1-e6edf3?style=for-the-badge&logo=github&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/⌨️_GitHub-thiago--t1-e6edf3?style=for-the-badge&logo=github&labelColor=0d1117" />
 </a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=0,2,30&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a0a,50:0a1a0d,100:0d1117&height=100&section=footer" width="100%" />
 
 > *"Security is not a final step — it is part of every step of the development cycle."*
 
