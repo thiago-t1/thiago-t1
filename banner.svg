@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#080b0f"/>
+      <stop offset="45%"  stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#001a0a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#00ff41" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%"   stop-color="#00ff41" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="860" height="180" fill="url(#bg)" rx="8"/>
+
+  <!-- Glow blob -->
+  <ellipse cx="430" cy="160" rx="300" ry="60" fill="url(#glow)" filter="url(#blur)"/>
+
+  <!-- Grid lines (subtle) -->
+  <g stroke="#1c2333" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="36" x2="860" y2="36"/>
+    <line x1="0" y1="72" x2="860" y2="72"/>
+    <line x1="0" y1="108" x2="860" y2="108"/>
+    <line x1="0" y1="144" x2="860" y2="144"/>
+    <line x1="172" y1="0" x2="172" y2="180"/>
+    <line x1="344" y1="0" x2="344" y2="180"/>
+    <line x1="516" y1="0" x2="516" y2="180"/>
+    <line x1="688" y1="0" x2="688" y2="180"/>
+  </g>
+
+  <!-- Corner brackets -->
+  <g stroke="#00ff41" stroke-width="1.5" fill="none" opacity="0.5">
+    <polyline points="16,36 16,16 36,16"/>
+    <polyline points="824,36 824,16 804,16"/>
+    <polyline points="16,144 16,164 36,164"/>
+    <polyline points="824,144 824,164 804,164"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="32" y="58" width="2" height="64" fill="#00ff41" rx="1" opacity="0.7"/>
+
+  <!-- Terminal prompt -->
+  <text x="44" y="80" font-family="monospace" font-size="12" fill="#00ff41" opacity="0.8">root@gt3tech:~$</text>
+
+  <!-- Main name -->
+  <text x="430" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="48" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1">Thiago<tspan fill="#00ff41">.</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="430" y="118" font-family="monospace" font-size="13" fill="#7d8590" text-anchor="middle" letter-spacing="2">FOUNDER  ·  FULL STACK DEVELOPER  ·  CYBERSECURITY</text>
+
+  <!-- Bottom green line -->
+  <rect x="0" y="177" width="860" height="2" fill="url(#line)" rx="1"/>
+
+  <!-- Right side tag -->
+  <text x="828" y="80" font-family="monospace" font-size="10" fill="#00ff41" text-anchor="end" opacity="0.6">GT3 TECH</text>
+  <text x="828" y="96" font-family="monospace" font-size="10" fill="#3d444d" text-anchor="end">gt3tech.app</text>
+</svg>
